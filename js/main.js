@@ -62,7 +62,7 @@ var App = {
 
     resume: function(link){
         if (link == "--open" || link =="-o"){
-            window.open('files/Resume.pdf', '_blank');
+            this.echo("|  PDF resume available on request: run " + commandText("linkedin"));
         }
         else {
             this.exec('exp')
@@ -76,8 +76,6 @@ var App = {
     about: function(){
         this.echo();
         this.echo("|  Name:              Justin Barlas");
-        this.echo("|  Phone:             727-542-4343");
-        this.echo("|  Email:             justin_barlas@brown.edu");
         this.echo();
         this.echo("|  Education:         Brown University \n" + 
                   "                      Sc.B. Candidate Applied Mathematics – Computer Science, Urban Studies; 4.0 GPA");
@@ -149,8 +147,8 @@ var App = {
 
     contact: function(){
         this.echo();
-        this.echo("|  " + commandText("Phone") + ":         727-542-4343");
-        this.echo("|  " + commandText("Email") + ":         justin_barlas@brown.edu");
+        this.echo("|  " + commandText("linkedin") + "        > Message me on LinkedIn");
+        this.echo("|  " + commandText("github") + "          > Find me on GitHub");
         this.echo();
     },
 
