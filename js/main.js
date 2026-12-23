@@ -62,7 +62,7 @@ var App = {
 
     resume: function(link){
         if (link == "--open" || link =="-o"){
-            window.open('files/Resume.pdf', '_blank');
+            this.echo("|  PDF resume available on request: run " + commandText("linkedin"));
         }
         else {
             this.exec('exp')
